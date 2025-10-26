@@ -1,0 +1,45 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+
+# Jupyter/IPython/Colab
+*.ipynb_checkpoints
+
+# VSCode settings (optional)
+.vscode/
+
+# Virtual environment
+venv/
+ENV/
+env/
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment/config secrets
+.env
+
+# Model weights / checkpoints (if you download or save any)
+*.ckpt
+*.pt
+*.bin
+*.h5
+
+# Logs and user data (if any)
+*.log
+
+# Gradio/Streamlit uploads, temp files
+uploads/
+tmp/
+cache/
+
+# Ignore assets ONLY IF you don't want screenshots tracked (otherwise remove this line)
+# assets/
+
+# Ignore examples ONLY IF you generate test data/code automatically
+# examples/
